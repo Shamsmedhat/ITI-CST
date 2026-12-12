@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #e6e6e5;
+  background-image: url(bg.png);
+  background-repeat: repeat;
+  color: #7aa300;
+  font-size: 11px;
+  text-align: center;
+}
+
+#page {
+  width: 900px;
+  margin: 0 auto;
+  padding: 22px 0 24px 0;
+}
+
+h1 {
+  margin: 0 0 16px 0;
+  padding: 0;
+  color: #7aa300;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.intro {
+  margin: 0 40px 8px 40px;
+  padding: 0;
+  color: #7aa300;
+  font-size: 11px;
+}
+
+.more {
+  margin: 0 0 10px 0;
+  padding: 0;
+  color: #7aa300;
+  font-size: 11px;
+}
+
+.more a:link,
+.more a:visited {
+  color: #7a5229;
+}
+
+.rule {
+  height: 4px;
+  margin: 6px 0 12px 0;
+  background-image: url(dots.png);
+  background-repeat: repeat-x;
+}
+
+.birds {
+  width: 900px;
+  margin: 0;
+}
+
+.birds td {
+  width: 286px;
+  padding: 8px 2px 6px 2px;
+}
+
+.birds img {
+  border: 0;
+}
+
+.name {
+  margin: 10px 0 3px 0;
+  padding: 0;
+  color: #7a5229;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.fact {
+  margin: 0;
+  padding: 0;
+  color: #7aa300;
+  font-size: 9px;
+}
+
+.closing {
+  margin: 18px 0 8px 0;
+  padding: 0;
+  color: #7aa300;
+  font-size: 24px;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.end {
+  margin: 12px 0 0 0;
+  padding: 0;
+  color: #7a5229;
+  font-size: 16px;
+  font-style: italic;
+  font-weight: bold;
+}

@@ -1,0 +1,127 @@
+body {
+  margin: 16px;
+  padding: 0;
+  background-color: #ffffff;
+  color: #555555;
+  font-size: 12px;
+}
+
+#login {
+  width: 280px;
+  border: 2px solid #7f6d9f;
+  padding: 28px 26px 22px 26px;
+}
+
+.social {
+  height: 24px;
+}
+
+.facebook,
+.twitter {
+  float: left;
+  height: 24px;
+  line-height: 24px;
+  padding: 0 10px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.facebook {
+  background-color: #3b5999;
+  margin-right: 6px;
+}
+
+.twitter {
+  background-color: #00aeed;
+}
+
+.facebook img,
+.twitter img {
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+.or {
+  clear: both;
+  margin: 22px 0 16px 0;
+  padding: 0;
+  text-align: center;
+}
+
+form {
+  margin: 0;
+  padding: 0;
+}
+
+.field {
+  margin: 0 0 10px 0;
+  padding: 0;
+}
+
+.field input {
+  width: 266px;
+  height: 20px;
+  margin: 0;
+  padding: 3px 6px;
+  border: 1px solid #c0c0c0;
+  color: #b0b0b0;
+  font-size: 13px;
+}
+
+.options {
+  height: 16px;
+  margin: 6px 0 12px 0;
+  color: #888888;
+  font-size: 11px;
+}
+
+.options input {
+  margin: 0 4px 0 0;
+  vertical-align: middle;
+}
+
+.options label {
+  vertical-align: middle;
+}
+
+.forgot {
+  float: right;
+  color: #888888;
+  font-size: 11px;
+  text-decoration: none;
+}
+
+.actions {
+  clear: both;
+  margin: 0;
+  padding: 0;
+}
+
+.login {
+  width: 280px;
+  height: 28px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background-color: #3b5999;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.join {
+  margin: 16px 0 4px 0;
+  padding: 0;
+  text-align: center;
+  color: #555555;
+  font-size: 12px;
+}
+
+.join a {
+  color: #00aced;
+  font-weight: bold;
+  text-decoration: none;
+}
