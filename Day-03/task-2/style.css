@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  padding: 8px;
+  background-color: #ffffff;
+  color: #404040;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 16px;
+}
+
+h1,
+h2 {
+  background-color: #f0f0f0;
+  color: #a4a400;
+  font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+  text-decoration: underline;
+}
+
+h1 {
+  margin: 12px 0 19px 0;
+  padding: 0;
+  font-size: 22pt;
+  font-weight: bold;
+  line-height: 36px;
+  text-align: center;
+}
+
+h2 {
+  margin: 16px 0 10px 0;
+  padding: 0;
+  font-size: 22px;
+  font-weight: normal;
+  line-height: 31px;
+}
+
+p {
+  margin: 16px 0;
+}
+
+.meal {
+  display: block;
+  border: 0;
+}
+
+.summary {
+  margin: 20px 0 16px 0;
+  line-height: 1.2;
+}
+
+ul,
+ol {
+  margin: 16px 0;
+  padding-left: 40px;
+}
+
+ol ul {
+  margin: 0;
+  list-style-type: circle;
+}
+
+.comment {
+  margin: 8px 40px;
+  padding: 6px 10px;
+  background-color: #ffffc8;
+  font-style: italic;
+}
+
+.comment p {
+  margin: 0 0 12px 0;
+}
+
+.comment .signature {
+  margin: 0;
+}
+
+a:link,
+a:visited {
+  color: #a4a400;
+}
+
+.links {
+  margin: 16px 0 10px 0;
+  line-height: 1.35;
+}
+
+.badges {
+  margin: 10px 0 0 0;
+}
+
+.badges img {
+  border: 0;
+  margin-right: 4px;
+}
